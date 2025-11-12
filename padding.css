@@ -1,0 +1,103 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Fjalla+One&family=Mozilla+Headline:wght@200..700&family=Playwrite+AU+QLD:wght@100..400&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+   
+}
+
+
+#container{
+    border-radius: 5px;
+    border: 2px solid;
+    width: 500px;
+    height: 350px;
+    padding-left: 40px;
+    padding-right: 40px;
+    padding-top: 15px;
+    font-size: 25px;
+    position: relative;
+    background: linear-gradient(blue,lightblue);
+    position: absolute;
+    top:150px;
+    left:30%;
+    
+    
+}
+
+#login{
+    padding-left: 1px;
+    padding:4px;
+    margin-left: 55px;
+    width: 110px;
+    background-color: rgb(56, 149, 210);
+    color: rgb(0, 0, 0);
+    font-size: 20px;
+    cursor: pointer;
+    border-radius: 30px;
+    border: 3px solid ;
+        
+}
+
+#login:hover{
+    padding:4px;
+    background-color: goldenrod;
+    width: 111px;
+}
+
+#username{
+    padding: 7px;
+    background-color: rgb(224, 231, 229);
+    font-size: 15px;
+    border-radius: 10px;
+    font-family: Fjalla One;
+    width: 200px;
+}
+
+#password{
+    padding: 7px;
+    background-color: rgb(224, 231, 229);
+    font-size: 15px;
+    border-radius: 10px;
+    font-family: Fjalla One;
+    width: 200px;
+    
+}
+
+h3{
+    font-family: Fjalla One;
+    text-decoration: underlne;
+
+}
+
+.images{
+   
+    width: 400px;
+    margin-bottom: 20vh;
+    
+}
+
+#sign img{
+    width: 400px;
+    float: right;
+    
+    
+}
+
+img{
+    position: relative;
+    bottom: 380px;
+    left:75px
+}
+
+h3{
+    color: antiquewhite;
+    font-size: 32px;
+    text-shadow: 2px 3px 4px black;
+}
+
+.main{
+    font-family: Fjalla One;
+    font-size: 20px;
+    color: azure;
+    text-shadow: 5px 5px 5px black ;
+}

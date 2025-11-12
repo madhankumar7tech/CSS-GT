@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+        }
+        .container{
+           display: grid;
+           grid-template-columns: 200px 1fr ;
+           grid-template-rows: 60px 1fr 80px;
+           gap: 5px;
+           height: 100vh;
+           padding: 10px;
+
+           grid-template-areas: 
+            "header header"
+            "main slider"
+            "footer footer" 
+           ;
+        }
+
+        .header{
+            background-color: rgb(100, 30, 147);
+            grid-area: header;
+            color: aliceblue;
+            padding: 10px;
+        }
+
+        .main{
+            background-color: rgb(48, 147, 30);
+            grid-area: main;
+            color: aliceblue;
+            padding: 10px;
+        }
+        .slider{
+            background-color: rgb(215, 42, 80);
+            grid-area: slider;
+            color: aliceblue;
+            padding: 10px;
+        }
+        .footer{
+            background-color: brown;
+            grid-area: footer;
+            color: aliceblue;
+            padding: 10px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="container" >
+      <div class="header">header</div>
+      <div class="main">main</div>
+      <div class="slider">slider</div>
+      <div class="footer">footer</div>
+    </div>
+    
+</body>
+</html>

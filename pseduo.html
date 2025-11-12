@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"/>
+<style>
+    #main::before{
+        content:"''";
+        color: brown;
+    }
+    #main::after{
+        content:".";
+    }
+
+    ul li:first-child{
+                color: brown;
+                font-weight: bold;
+    }
+    .but:hover{
+        color: blue;
+        background-color: aquamarine;
+    }
+    .but:active{
+
+        background-color: blue;
+    }
+    .but:focus{
+        background-color: brown;
+    }
+    .but:visited{
+        background-color: gold;
+    }
+    #me::first-letter{
+        color: brown;
+        font-weight: bold;
+        font-size: 20px;
+
+    }
+
+    #me::selection{
+        color: rgb(50, 7, 238);
+    }
+    #roc{
+        padding-left: 10px;
+        color: blueviolet
+        ;
+    }
+
+</style>
+<body>
+
+    <p id="main">my name is madhankumar </p>
+
+    <ul>
+        <li>java <i class="fas fa-heart"></i></li>
+        <li>html<i class="fas fa-star"></i></li>
+        <li>css<i class="fas fa-rocket" id="roc"></i></li>
+    </ul>
+    
+    <br>
+
+    <button class="but">hower me</button>
+
+    <br>
+
+    <p id="me" >Good morning every one i am madhankumar from full stack developer role.</p>
+</body>
+</html>

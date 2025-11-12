@@ -1,0 +1,41 @@
+
+
+h1{
+    color: rgb(12, 119, 213);
+   
+    font-style: italic;
+    font-size: 50px;
+}
+
+#carone{
+    color: rgb(238, 5, 5);
+    font-family: fjalla one;
+}
+
+span{
+    background-color: yellow;
+}
+
+h1{
+    border: 3px solid rgb(10, 249, 50);
+    width: 150px;
+    border-style: outset;
+    border-radius: 3px;
+    border-color: gold;
+    box-sizing: 2px;
+
+}
+#cartwo{
+    font-style: italic;
+}
+body{
+    background-image: url(whitecar.png);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: left;
+    padding: 10px;
+
+
+}
+
